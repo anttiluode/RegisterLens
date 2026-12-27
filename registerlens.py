@@ -51,6 +51,7 @@ def fit_registers(m):
     Y = m.word_states([w for w, o in zip(fw, fok) if o])
     vw, vs, _ = src["val"]
     tw, ts, tok = src["test"]
+    m._fit = dict(fs=fs, fok=fok, Y=Y, vw=vw, vs=vs, tw=tw, ts=ts)
     regs, info = {}, {}
     for l in BLOCKS:
         best = None

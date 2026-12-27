@@ -1,0 +1,25 @@
+11:45:07 loading Qwen3-1.7B ...
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  10%|#         | 32/311 [00:00<00:00, 288.38it/s]Loading weights:  20%|#9        | 61/311 [00:00<00:01, 144.37it/s]Loading weights:  26%|##5       | 80/311 [00:00<00:01, 130.87it/s]Loading weights:  31%|###       | 95/311 [00:00<00:01, 124.45it/s]Loading weights:  35%|###5      | 109/311 [00:00<00:01, 115.38it/s]Loading weights:  39%|###9      | 122/311 [00:00<00:01, 111.10it/s]Loading weights:  43%|####3     | 134/311 [00:01<00:01, 99.48it/s] Loading weights:  47%|####6     | 145/311 [00:01<00:01, 93.98it/s]Loading weights:  50%|####9     | 155/311 [00:01<00:01, 88.66it/s]Loading weights:  54%|#####3    | 167/311 [00:01<00:01, 90.15it/s]Loading weights:  57%|#####6    | 177/311 [00:01<00:01, 85.01it/s]Loading weights:  60%|######    | 187/311 [00:01<00:01, 81.22it/s]Loading weights:  64%|######3   | 199/311 [00:01<00:01, 82.12it/s]Loading weights:  68%|######7   | 210/311 [00:02<00:01, 81.79it/s]Loading weights:  71%|#######1  | 221/311 [00:02<00:01, 82.75it/s]Loading weights:  74%|#######3  | 230/311 [00:02<00:01, 76.03it/s]Loading weights:  78%|#######8  | 244/311 [00:02<00:00, 84.35it/s]Loading weights:  81%|########1 | 253/311 [00:02<00:00, 80.23it/s]Loading weights:  85%|########5 | 265/311 [00:02<00:00, 78.51it/s]Loading weights:  88%|########7 | 273/311 [00:02<00:00, 75.12it/s]Loading weights:  91%|#########1| 284/311 [00:02<00:00, 83.26it/s]Loading weights:  96%|#########5| 298/311 [00:03<00:00, 86.47it/s]Loading weights: 100%|##########| 311/311 [00:03<00:00, 97.58it/s]
+11:46:38 register from block 20: ridge 0.1, copy val 1.000, test 1.000
+11:47:02 register from block 24: ridge 0.01, copy val 1.000, test 1.000
+11:47:26 register from block 27: ridge 0.1, copy val 0.997, test 1.000
+11:47:31 operation rows: 156, answered correctly (used): 133
+11:47:55 mixed register from block 20: ridge 0.01, copy val 1.000, test 1.000
+11:48:19 mixed register from block 24: ridge 0.1, copy val 1.000, test 1.000
+11:48:44 mixed register from block 27: ridge 0.01, copy val 0.997, test 1.000
+11:48:56 opposite twice     base 0.00/0.00  orc 0.80/0.95  reg20 0.15/0.05  reg24 0.80/0.55  reg27 0.60/0.38
+11:49:01 young of female    base 0.00/0.00  orc 0.40/0.80  reg20 0.50/0.20  reg24 0.60/0.20  reg27 0.20/0.00
+11:49:07 past of opposite   base 0.00/0.00  orc 0.85/1.00  reg20 0.00/0.05  reg24 0.45/0.35  reg27 0.20/0.15
+11:49:14 opposite of past   base 0.00/0.00  orc 0.60/1.00  reg20 0.50/0.85  reg24 0.60/0.85  reg27 0.50/0.85
+11:49:14   orc    acc 0.663  copy-acc 0.938  now 1.00  copy 1.00  answer 1.00
+11:49:14   reg20  acc 0.287  copy-acc 0.287  now 0.89  copy 0.73  answer 0.64
+11:49:14   reg24  acc 0.612  copy-acc 0.488  now 0.89  copy 0.88  answer 0.95
+11:49:14   reg27  acc 0.375  copy-acc 0.344  now 0.76  copy 0.69  answer 0.72
+11:49:14 {
+ "P4": {
+  "copy_computed": 0.2875,
+  "compose": 0.2875,
+  "copy_test": 1.0,
+  "holds": false
+ }
+}
