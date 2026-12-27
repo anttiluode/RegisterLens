@@ -112,8 +112,9 @@ to it. This closes the register thread.
   kinds of computation, it loses which word was computed. The composition step itself is not where it fails.
   Fitting on more kinds of operation states helps only for those kinds, at least for a linear ridge map with about
   130 operation rows.
-* The register that works is still the 18 Dec "oracle" one: snap the late state to a word, then write that word's
-  true state. That needs a nearest-word lookup (it is discrete), but it decodes no text into the context.
+* The register that works is the 18 Dec "oracle" one, which uses no ground truth: take the word the model itself
+  decodes, then write that word's clean state. Run 4 shows the rest of the output distribution adds nothing to it.
+  In effect this is feeding the word back in, as chain-of-thought text does.
 * The now/later lens story did not survive. The readout ratios fall together; they do not split.
 
 ## Files
