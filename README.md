@@ -1,11 +1,12 @@
 # RegisterLens
 
-Why the 18 Dec silent register (ProceduralAImemory) copies but cannot compose, in frozen Qwen3-1.7B. And a fix
-that gets close to the oracle.
+Why the 18 Dec silent register (ProceduralAImemory) copies but cannot compose, in frozen Qwen3-1.7B. A fix
+that looked close to the oracle did **not** survive a held-out confirmation.
 
 ```
 python3.13 registerlens.py     run 1: copy-only ridge registers from blocks 12-27, exact readouts   (~4 min, GPU)
 python3.13 mixed.py            run 2: registers fitted on copy + operation-answer states           (~4 min)
+python3.13 confirm.py          run 3: held-out confirmation, block 24 named in advance             (~5 min)
 ```
 
 Predictions were committed before each run: `PREDICTIONS.md` (d65c9b6, then Astra's controls in cc9a02c, then
@@ -58,11 +59,33 @@ intermediate are dropped. Opposite, the first step of two compositions, is effec
   items per composition. Opposite of past has a trained first step (past). Before anyone builds on block 24, it
   needs a held-out confirmation with new compositions, a fresh seed, and block 24 named in advance.
 
+## Run 3: held-out confirmation FAILS
+Predictions are in `CONFIRM_PREDICTIONS.md` (9c7da64, before the run). There are three new compositions, each ending
+in a relation the fit never saw. The seed is fresh (7). The fit is refitted with every new word banned, and so are
+the first-step relations (opposite, young; next only on other sequences).
+
+| arm | comparative of opposite | plural of young | next of next | mean | copy of computed |
+| --- | --- | --- | --- | --- | --- |
+| oracle | 0.85 | 0.39 | 0.57 | 0.60 | 0.94 |
+| copy-only 24 | 0.65 | 0.06 | 0.00 | 0.24 | 0.25 |
+| **mixed 24** | 0.35 | 0.00 | 0.03 | **0.13** | 0.10 |
+| mixed 27 | 0.60 | 0.06 | 0.00 | 0.22 | 0.30 |
+
+* H1 fails (0.13 vs 0.75 x 0.60). H2 fails (mixed is worse than copy-only). H3 holds (test-noun copy 1.00).
+* **The run-2 block-24 result was not a general fix.** The likely reading is that the mixed register helps only when
+  the first step's relation was in its fit. In run 2 that was female (young of female) and past (opposite of past).
+  Results also swing a lot with the seed: copy-only 24 composes comparative-of-opposite at 0.65 here.
+* What does replicate: composition follows the register's copy of the computed intermediate, in every arm and
+  every run. A linear bridge from a late block keeps the word only for kinds of states it was fitted on.
+
 ## What it means
-* For ThoughtMachine / ConsolidatingBrain the main block is not "silent states can't compose". It is that the bridge
-  back into the slot was fitted on the wrong distribution of states. Fitted on states the model actually produces
-  while computing, a linear bridge from a late block nearly matches writing the true word.
+* For ThoughtMachine / ConsolidatingBrain the failure point is the bridge back into the slot. On states from new
+  kinds of computation, it loses which word was computed. The composition step itself is not where it fails.
+  Fitting on more kinds of operation states helps only for those kinds, at least for a linear ridge map with about
+  130 operation rows.
+* The register that works is still the 18 Dec "oracle" one: snap the late state to a word, then write that word's
+  true state. That needs a nearest-word lookup (it is discrete), but it decodes no text into the context.
 * The now/later lens story did not survive. The readout ratios fall together; they do not split.
 
 ## Files
-`registerlens.py`, `mixed.py`, `runs/results.json`, `runs/mixed.json`, `run.out`, `mixed.out`.
+`registerlens.py`, `mixed.py`, `confirm.py`, `runs/results.json`, `runs/mixed.json`, `runs/confirm.json`, `run.out`, `mixed.out`, `confirm.out`.

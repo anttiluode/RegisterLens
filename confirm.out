@@ -1,0 +1,39 @@
+11:51:34 loading Qwen3-1.7B ...
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   6%|6         | 19/311 [00:00<00:01, 177.06it/s]Loading weights:  14%|#4        | 44/311 [00:00<00:01, 216.44it/s]Loading weights:  21%|##1       | 66/311 [00:00<00:01, 139.62it/s]Loading weights:  27%|##6       | 83/311 [00:00<00:01, 124.70it/s]Loading weights:  32%|###1      | 98/311 [00:00<00:01, 127.25it/s]Loading weights:  36%|###6      | 112/311 [00:00<00:01, 109.76it/s]Loading weights:  40%|###9      | 124/311 [00:01<00:01, 106.45it/s]Loading weights:  44%|####3     | 136/311 [00:01<00:01, 109.74it/s]Loading weights:  48%|####7     | 148/311 [00:01<00:01, 105.79it/s]Loading weights:  51%|#####1    | 159/311 [00:01<00:01, 102.76it/s]Loading weights:  55%|#####4    | 170/311 [00:01<00:01, 99.90it/s] Loading weights:  59%|#####8    | 182/311 [00:01<00:01, 101.03it/s]Loading weights:  62%|######2   | 193/311 [00:01<00:01, 101.26it/s]Loading weights:  66%|######5   | 204/311 [00:01<00:01, 101.12it/s]Loading weights:  69%|######9   | 215/311 [00:01<00:01, 95.93it/s] Loading weights:  72%|#######2  | 225/311 [00:02<00:01, 83.78it/s]Loading weights:  76%|#######6  | 237/311 [00:02<00:00, 91.64it/s]Loading weights:  79%|#######9  | 247/311 [00:02<00:00, 88.20it/s]Loading weights:  83%|########2 | 257/311 [00:02<00:00, 87.09it/s]Loading weights:  86%|########5 | 266/311 [00:02<00:00, 81.56it/s]Loading weights:  88%|########8 | 275/311 [00:02<00:00, 76.77it/s]Loading weights:  92%|#########1| 286/311 [00:02<00:00, 77.74it/s]Loading weights:  95%|#########5| 296/311 [00:02<00:00, 83.20it/s]Loading weights: 100%|##########| 311/311 [00:03<00:00, 103.58it/s]
+11:51:53 comparative of opposite: step-1 intermediates ['small', 'short', 'narrow', 'thin', 'light', 'shallow'] ...
+11:51:54 plural of young: step-1 intermediates ['calf', 'foal', 'lamb', 'kid', 'piglet', 'duckling'] ...
+11:51:56 next of next: step-1 intermediates ['B', 'C', 'D', 'E', 'F', 'G'] ...
+11:53:12 register from block 20: ridge 0.001, copy val 1.000, test 0.997
+11:53:36 register from block 24: ridge 0.1, copy val 1.000, test 1.000
+11:54:00 register from block 27: ridge 0.01, copy val 1.000, test 1.000
+11:54:04 operation rows 142, used 124
+11:54:29 mixed 20: ridge 0.001, copy test 1.000
+11:54:54 mixed 24: ridge 0.01, copy test 0.997
+11:55:18 mixed 27: ridge 0.1, copy test 0.997
+11:55:27 comparative of opposite  base 0.00/0.00  orc 0.85/1.00  copy20 0.05/0.00  copy24 0.65/0.60  copy27 0.15/0.00  mixed20 0.00/0.00  mixed24 0.35/0.25  mixed27 0.60/0.70
+11:55:34 plural of young          base 0.00/0.00  orc 0.39/0.83  copy20 0.00/0.00  copy24 0.06/0.11  copy27 0.00/0.00  mixed20 0.00/0.00  mixed24 0.00/0.06  mixed27 0.06/0.17
+11:55:48 next of next             base 0.00/0.00  orc 0.57/1.00  copy20 0.00/0.00  copy24 0.00/0.03  copy27 0.00/0.00  mixed20 0.00/0.03  mixed24 0.03/0.00  mixed27 0.00/0.03
+11:55:48   orc      compose 0.602  copy-of-computed 0.944
+11:55:48   copy20   compose 0.017  copy-of-computed 0.000
+11:55:48   copy24   compose 0.235  copy-of-computed 0.246
+11:55:48   copy27   compose 0.050  copy-of-computed 0.000
+11:55:48   mixed20  compose 0.000  copy-of-computed 0.009
+11:55:48   mixed24  compose 0.126  copy-of-computed 0.102
+11:55:48   mixed27  compose 0.219  copy-of-computed 0.298
+11:55:48 {
+ "H1": {
+  "mixed24": 0.12567567567567567,
+  "orc": 0.6021521521521521,
+  "holds": false
+ },
+ "H2": {
+  "mixed24": 0.12567567567567567,
+  "copy24": 0.2351851851851852,
+  "holds": false
+ },
+ "H3": {
+  "copy_test": 0.9973333333333333,
+  "holds": true
+ },
+ "confirmed": false
+}

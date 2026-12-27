@@ -1,0 +1,268 @@
+{
+ "registers": {
+  "copy20": {
+   "ridge": 0.001,
+   "copy_val": 1.0,
+   "copy_test": 0.9973333333333333
+  },
+  "copy24": {
+   "ridge": 0.1,
+   "copy_val": 1.0,
+   "copy_test": 1.0
+  },
+  "copy27": {
+   "ridge": 0.01,
+   "copy_val": 1.0,
+   "copy_test": 1.0
+  },
+  "op_rows": 142,
+  "op_used": 124,
+  "mixed20": {
+   "ridge": 0.001,
+   "copy_val": 1.0,
+   "copy_test": 1.0
+  },
+  "mixed24": {
+   "ridge": 0.01,
+   "copy_val": 1.0,
+   "copy_test": 0.9973333333333333
+  },
+  "mixed27": {
+   "ridge": 0.1,
+   "copy_val": 1.0,
+   "copy_test": 0.9973333333333333
+  }
+ },
+ "comps": {
+  "comparative of opposite": {
+   "intermediate": [
+    "small",
+    "short",
+    "narrow",
+    "thin",
+    "light",
+    "shallow",
+    "cold",
+    "cold",
+    "dry",
+    "easy",
+    "smooth",
+    "quiet",
+    "dark",
+    "slow",
+    "empty",
+    "dirty",
+    "dull",
+    "weak",
+    "poor",
+    "late"
+   ],
+   "base": {
+    "acc": 0.0,
+    "copy_acc": 0.0
+   },
+   "orc": {
+    "acc": 0.85,
+    "copy_acc": 1.0
+   },
+   "copy20": {
+    "acc": 0.05,
+    "copy_acc": 0.0
+   },
+   "copy24": {
+    "acc": 0.65,
+    "copy_acc": 0.6
+   },
+   "copy27": {
+    "acc": 0.15,
+    "copy_acc": 0.0
+   },
+   "mixed20": {
+    "acc": 0.0,
+    "copy_acc": 0.0
+   },
+   "mixed24": {
+    "acc": 0.35,
+    "copy_acc": 0.25
+   },
+   "mixed27": {
+    "acc": 0.6,
+    "copy_acc": 0.7
+   }
+  },
+  "plural of young": {
+   "intermediate": [
+    "calf",
+    "foal",
+    "lamb",
+    "kid",
+    "piglet",
+    "duckling",
+    "chick",
+    "puppy",
+    "kitten",
+    "cub",
+    "cub",
+    "fawn",
+    "joey",
+    "froglet",
+    "chick",
+    "young",
+    "chick",
+    "calf"
+   ],
+   "base": {
+    "acc": 0.0,
+    "copy_acc": 0.0
+   },
+   "orc": {
+    "acc": 0.3888888888888889,
+    "copy_acc": 0.8333333333333334
+   },
+   "copy20": {
+    "acc": 0.0,
+    "copy_acc": 0.0
+   },
+   "copy24": {
+    "acc": 0.05555555555555555,
+    "copy_acc": 0.1111111111111111
+   },
+   "copy27": {
+    "acc": 0.0,
+    "copy_acc": 0.0
+   },
+   "mixed20": {
+    "acc": 0.0,
+    "copy_acc": 0.0
+   },
+   "mixed24": {
+    "acc": 0.0,
+    "copy_acc": 0.05555555555555555
+   },
+   "mixed27": {
+    "acc": 0.05555555555555555,
+    "copy_acc": 0.16666666666666666
+   }
+  },
+  "next of next": {
+   "intermediate": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "A",
+    "I",
+    "you",
+    "F",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "D",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Venus",
+    "Mars",
+    "Mars",
+    "Jupiter",
+    "Saturn",
+    "Mars",
+    "and",
+    "mi",
+    "mo",
+    "ga",
+    "moon",
+    "la",
+    "two"
+   ],
+   "base": {
+    "acc": 0.0,
+    "copy_acc": 0.0
+   },
+   "orc": {
+    "acc": 0.5675675675675675,
+    "copy_acc": 1.0
+   },
+   "copy20": {
+    "acc": 0.0,
+    "copy_acc": 0.0
+   },
+   "copy24": {
+    "acc": 0.0,
+    "copy_acc": 0.02702702702702703
+   },
+   "copy27": {
+    "acc": 0.0,
+    "copy_acc": 0.0
+   },
+   "mixed20": {
+    "acc": 0.0,
+    "copy_acc": 0.02702702702702703
+   },
+   "mixed24": {
+    "acc": 0.02702702702702703,
+    "copy_acc": 0.0
+   },
+   "mixed27": {
+    "acc": 0.0,
+    "copy_acc": 0.02702702702702703
+   }
+  }
+ },
+ "means": {
+  "orc": {
+   "acc": 0.6021521521521521,
+   "copy_acc": 0.9444444444444445
+  },
+  "copy20": {
+   "acc": 0.016666666666666666,
+   "copy_acc": 0.0
+  },
+  "copy24": {
+   "acc": 0.2351851851851852,
+   "copy_acc": 0.246046046046046
+  },
+  "copy27": {
+   "acc": 0.049999999999999996,
+   "copy_acc": 0.0
+  },
+  "mixed20": {
+   "acc": 0.0,
+   "copy_acc": 0.009009009009009009
+  },
+  "mixed24": {
+   "acc": 0.12567567567567567,
+   "copy_acc": 0.10185185185185186
+  },
+  "mixed27": {
+   "acc": 0.21851851851851853,
+   "copy_acc": 0.2978978978978979
+  }
+ },
+ "verdict": {
+  "H1": {
+   "mixed24": 0.12567567567567567,
+   "orc": 0.6021521521521521,
+   "holds": false
+  },
+  "H2": {
+   "mixed24": 0.12567567567567567,
+   "copy24": 0.2351851851851852,
+   "holds": false
+  },
+  "H3": {
+   "copy_test": 0.9973333333333333,
+   "holds": true
+  },
+  "confirmed": false
+ }
+}
