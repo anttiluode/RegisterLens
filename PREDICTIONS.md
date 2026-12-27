@@ -1,0 +1,37 @@
+# RegisterLens: predictions (written before any run, 27 Dec 2026)
+
+## Question
+ProceduralAImemory (18 Dec) fitted a silent "register": a ridge map from the answer state at block 20 to a word's
+state in a slot at block 8, in frozen Qwen3-1.7B. It copied held-out words 100% of the time and failed at
+composition (past of opposite 0.05, oracle 0.75). Its README guessed it carries "what to say", not "what it is".
+
+The 8 Dec offset lens adds a sharper reading. A late state at the answer position is mostly the readout of the word
+about to be said. Mapped back to block 8, it can still push that word out (now, and through copying heads later),
+but it lacks what the next operation reads in order to compute with the word.
+
+## Setup
+* Same code, model, revision, seed (0), word lists and composition items as ProceduralAImemory. The ridge register
+  is refitted exactly as there (copy frames only, test nouns held out). Check: source block 20, copy on test ~1.0.
+* Compositions scored: opposite twice, young of female, past of opposite, opposite of past. Kind of capital is
+  excluded (constant answer).
+* Step-2 frames as in the register chain. Three writes into the slot (output of block 8):
+  base (the neutral " thing", nothing written), reg (the register from step 1's state), orc (the decoded step-1
+  word's true slot state).
+* Three exact readouts, with no linearisation. For each, effect = readout(write) - readout(base):
+  - NOW: logit of the intermediate word w at the slot position itself.
+  - COPY: logit of w at the answer position (the last token of the frame).
+  - ANSWER: logit of the correct final answer at the answer position.
+* Pooled ratio for each readout = sum over items of effect(reg) / sum over items of effect(orc).
+
+## Predictions
+* **P1 (dissociation).** NOW and COPY pooled ratios are both >= 0.7. ANSWER pooled ratio <= 0.5.
+  P1 holds if all three hold.
+* **P2 (source block).** Ridge registers are fitted the same way from source blocks 12, 14 and 16. Their mean
+  composition accuracy (4 compositions, averaged over the three blocks) beats block 20's by >= 0.15 absolute.
+  Their copy fidelity on test nouns stays >= 0.9.
+  Reason: earlier states at the answer position are less committed to "say w now" and carry more of w as content.
+* **P3 (the same dissociation explains P2).** Across source blocks 12, 14, 16, 20, 24, the ANSWER pooled ratio and
+  composition accuracy have Spearman >= 0.8. NOW does not: its Spearman with accuracy is < 0.5.
+
+Demos are drawn with the generator reset to the same seed for every register, so every register sees the same
+frames. Items are few (10-20 per composition), so read accuracies to about +-0.1.
