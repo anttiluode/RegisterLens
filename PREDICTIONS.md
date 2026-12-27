@@ -35,3 +35,14 @@ but it lacks what the next operation reads in order to compute with the word.
 
 Demos are drawn with the generator reset to the same seed for every register, so every register sees the same
 frames. Items are few (10-20 per composition), so read accuracies to about +-0.1.
+
+## Addendum, 27 Dec 2026, before any run: Astra's controls (hi.txt 11:37)
+* Every arm (base, oracle, each register) uses the same step-1 output and the same step-2 slot frame per item. This
+  was already the design. Step-2 demos now exclude the start word, the decoded intermediate and the accepted answers.
+* Copy of the COMPUTED intermediate: the same step-1 output, written into a copy frame ("same", demos that exclude
+  that word), for register vs oracle. The 18 Dec 100% copy used separate copy prompts on plain nouns.
+  New prediction **C1**: the block-20 register copies the computed intermediate at >= 0.8, and the oracle does too.
+  If C1 fails, the register loses the word itself on computed states and P1's story does not apply as stated.
+* Reference figures: the cleaned second run reports past of opposite 85/5/80 (text/ridge/oracle). The README table
+  (90/5/75) is from the first, contaminated run.
+* "After block index 8" = h9 in the 8 Dec lens.
