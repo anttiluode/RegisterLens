@@ -1,0 +1,48 @@
+11:39:05 loading Qwen3-1.7B ...
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  10%|#         | 32/311 [00:00<00:01, 262.46it/s]Loading weights:  19%|#8        | 59/311 [00:00<00:02, 119.58it/s]Loading weights:  24%|##4       | 75/311 [00:00<00:02, 101.10it/s]Loading weights:  28%|##7       | 87/311 [00:00<00:02, 101.24it/s]Loading weights:  32%|###1      | 99/311 [00:00<00:02, 96.52it/s] Loading weights:  35%|###5      | 110/311 [00:01<00:02, 80.22it/s]Loading weights:  39%|###8      | 121/311 [00:01<00:02, 81.47it/s]Loading weights:  42%|####2     | 132/311 [00:01<00:02, 85.37it/s]Loading weights:  45%|####5     | 141/311 [00:01<00:01, 85.54it/s]Loading weights:  48%|####8     | 150/311 [00:01<00:02, 74.74it/s]Loading weights:  51%|#####     | 158/311 [00:02<00:04, 35.36it/s]Loading weights:  59%|#####8    | 183/311 [00:02<00:02, 63.43it/s]Loading weights:  62%|######2   | 194/311 [00:03<00:03, 35.99it/s]Loading weights:  65%|######5   | 203/311 [00:03<00:04, 25.94it/s]Loading weights:  68%|######7   | 210/311 [00:04<00:04, 23.82it/s]Loading weights:  69%|######9   | 215/311 [00:04<00:04, 22.31it/s]Loading weights:  70%|#######   | 219/311 [00:04<00:05, 16.41it/s]Loading weights:  72%|#######2  | 225/311 [00:05<00:04, 19.90it/s]Loading weights:  74%|#######3  | 229/311 [00:05<00:04, 19.68it/s]Loading weights:  75%|#######4  | 233/311 [00:05<00:04, 16.69it/s]Loading weights:  76%|#######6  | 237/311 [00:05<00:03, 19.06it/s]Loading weights:  77%|#######7  | 240/311 [00:06<00:04, 17.74it/s]Loading weights:  78%|#######8  | 243/311 [00:06<00:03, 17.33it/s]Loading weights:  79%|#######9  | 246/311 [00:06<00:03, 16.89it/s]Loading weights:  80%|#######9  | 248/311 [00:06<00:04, 12.82it/s]Loading weights:  80%|########  | 250/311 [00:06<00:05, 11.91it/s]Loading weights:  81%|########1 | 252/311 [00:07<00:05, 11.74it/s]Loading weights:  84%|########4 | 262/311 [00:07<00:03, 15.75it/s]Loading weights:  85%|########4 | 264/311 [00:07<00:03, 14.79it/s]Loading weights:  87%|########6 | 270/311 [00:07<00:01, 20.51it/s]Loading weights:  88%|########7 | 273/311 [00:08<00:03, 12.36it/s]Loading weights:  88%|########8 | 275/311 [00:08<00:03, 10.71it/s]Loading weights:  90%|######### | 281/311 [00:09<00:03,  9.21it/s]Loading weights:  91%|######### | 283/311 [00:09<00:03,  8.87it/s]Loading weights:  94%|#########3| 292/311 [00:10<00:01, 15.60it/s]Loading weights:  95%|#########5| 296/311 [00:10<00:01, 11.81it/s]Loading weights:  96%|#########5| 298/311 [00:10<00:01, 10.73it/s]Loading weights:  97%|#########7| 303/311 [00:11<00:00, 11.56it/s]Loading weights: 100%|##########| 311/311 [00:11<00:00, 27.64it/s]
+11:41:22 register from block 12: ridge 0.01, copy val 0.389, test 0.379
+11:41:47 register from block 14: ridge 0.1, copy val 0.240, test 0.275
+11:42:12 register from block 16: ridge 0.1, copy val 0.229, test 0.261
+11:42:37 register from block 20: ridge 0.01, copy val 1.000, test 1.000
+11:43:02 register from block 24: ridge 0.01, copy val 0.997, test 0.997
+11:43:27 register from block 27: ridge 0.1, copy val 0.997, test 1.000
+11:43:46 opposite twice     base 0.00/0.00  orc 0.80/0.95  reg12 0.00/0.00  reg14 0.00/0.00  reg16 0.03/0.00  reg20 0.07/0.03  reg24 0.45/0.20  reg27 0.80/0.60
+11:43:54 young of female    base 0.00/0.00  orc 0.40/0.80  reg12 0.00/0.00  reg14 0.00/0.00  reg16 0.00/0.00  reg20 0.30/0.20  reg24 0.40/0.20  reg27 0.30/0.30
+11:44:03 past of opposite   base 0.00/0.00  orc 0.85/1.00  reg12 0.10/0.00  reg14 0.00/0.00  reg16 0.00/0.00  reg20 0.00/0.00  reg24 0.00/0.05  reg27 0.35/0.40
+11:44:13 opposite of past   base 0.00/0.00  orc 0.60/1.00  reg12 0.00/0.00  reg14 0.00/0.00  reg16 0.00/0.00  reg20 0.10/0.05  reg24 0.35/0.35  reg27 0.35/0.40
+11:44:15 scores (pooled effect ratio vs oracle; acc = mean over the 4 compositions)
+11:44:15   orc    acc 0.663  copy-acc 0.938  now 1.00  copy 1.00  answer 1.00
+11:44:15   reg12  acc 0.025  copy-acc 0.000  now 0.34  copy 0.19  answer 0.14
+11:44:15   reg14  acc 0.000  copy-acc 0.000  now 0.28  copy 0.10  answer 0.10
+11:44:15   reg16  acc 0.006  copy-acc 0.000  now 0.51  copy 0.12  answer 0.10
+11:44:15   reg20  acc 0.119  copy-acc 0.069  now 0.74  copy 0.46  answer 0.39
+11:44:15   reg24  acc 0.300  copy-acc 0.200  now 0.72  copy 0.57  answer 0.53
+11:44:15   reg27  acc 0.450  copy-acc 0.425  now 0.90  copy 0.78  answer 0.85
+11:44:15 {
+ "C1": {
+  "reg20": 0.06875,
+  "orc": 0.9375,
+  "holds": false
+ },
+ "P1": {
+  "now": 0.7406481559168578,
+  "copy": 0.45932191366177577,
+  "answer": 0.3910652903916453,
+  "holds": false
+ },
+ "P2": {
+  "mid": 0.010416666666666666,
+  "reg20": 0.11875,
+  "copy_mid": [
+   0.37866666666666665,
+   0.27466666666666667,
+   0.2613333333333333
+  ],
+  "holds": false
+ },
+ "P3": {
+  "answer_rho": 0.9999999999999999,
+  "now_rho": 0.7999999999999999,
+  "holds": false
+ }
+}

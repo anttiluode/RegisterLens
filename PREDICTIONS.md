@@ -46,3 +46,16 @@ frames. Items are few (10-20 per composition), so read accuracies to about +-0.1
 * Reference figures: the cleaned second run reports past of opposite 85/5/80 (text/ridge/oracle). The README table
   (90/5/75) is from the first, contaminated run.
 * "After block index 8" = h9 in the 8 Dec lens.
+
+## Addendum 2, 27 Dec 2026, after run 1 and before run 2
+Run 1: C1, P1, P2 and P3 all fail (see README). The block-20 register copies plain nouns at 1.00 and the computed
+intermediate at 0.07, so it loses the word itself on computed states. A copy-only fit never saw a state from an
+operation frame.
+
+Run 2 fix: a MIXED register. Same ridge, same source blocks (20, 24, 27), fitted on the copy rows plus answer states of
+operation frames (female, past, young, kind, and next on days/months/numbers/ordinals). Only frames the model
+answers correctly are used, and the target is the true slot state of the answer. Pairs are dropped if they hold any
+composition item, accepted answer or run-1 decoded intermediate. Operation rows are repeated 10x. The ridge
+strength is chosen on validation copy as before.
+* **P4.** The mixed block-20 register copies the computed intermediate at >= 0.6, reaches mean composition accuracy
+  >= 0.4 (copy-only 0.12, oracle 0.66), and keeps test-noun copy >= 0.9.
